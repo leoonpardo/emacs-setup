@@ -1,0 +1,18 @@
+(defcfg
+  input  (device-file "/dev/input/event4")   ;; teclado externo Logitech
+  output (uinput-sink "KMonad output")
+  fallthrough true
+  allow-cmd true
+)
+
+
+(defsrc 
+  left   -   =   backspace   .   [   ]   enter   ;   '   \   /   rshift   q   3   4   5   v   f2
+   
+   
+)
+
+
+(deflayer mylayer
+  semicolon   n   m   b   tab   o   u   k   l   g   j   q   h   y   i   t   v   space   enter
+)
