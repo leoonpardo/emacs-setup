@@ -1,0 +1,19 @@
+
+(defcfg
+  input  (device-file "/dev/input/event3")   ;; teclado interno
+  output (uinput-sink "KMonad output")
+  fallthrough true
+  allow-cmd true
+)
+
+
+(defsrc 
+  ralt   numlock   kp/   kp*   left   up   kp7   kp8   kp9   kp+   kp4   kp5   kp6   kp2   kp3   q   3   4   5   v   f4
+   
+   
+)
+
+
+(deflayer mylayer
+  semicolon   n   m   b   semicolon   tab   p   o   u   k   l   g   j   q   h   y   i   t   v   backspace   enter
+)
