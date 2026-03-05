@@ -37,6 +37,9 @@ function _G.input_buscador()
     vim.cmd("startinsert")
 end
 function _G.get_search_line()
+    vim.api.nvim_set_keymap("n", "<Tab>", ":lua _G.get_search_next()<CR>", { noremap = true, silent = true })
+    vim.api.nvim_set_keymap("n", "<Space>", ":lua _G.get_search_prev()<CR>", { noremap = true, silent = true })
+    _G.input_modex = 1
     local line = vim.api.nvim_get_current_line()
     local input = line:gsub("^Buscar:%s*", "")
     if input == "" then return end
